@@ -3,48 +3,13 @@
   "source": "https://github.com/users/pablocamarillo/contributions",
   "source_type": "GitHub anonymous contribution calendar HTML",
   "scope": "Contributions visible on the public GitHub profile. Counts and intensity levels are supplied by GitHub.",
-  "as_of": "2026-12-26",
-  "fetched_at": "2026-12-26T22:04:28.572Z",
-  "source_sha256": "9f4261a06b336408b84dd7287c63cc5ca7ccdbf4e2f7697d5804ee4e29a9f786",
-  "from": "2025-12-21",
-  "to": "2026-12-26",
+  "as_of": "2026-12-28",
+  "fetched_at": "2026-12-28T06:58:17.269Z",
+  "source_sha256": "919d0ee2695ed71f6ce21e0183662ecbc7b268582bb0bb78342109f9cdf65ac4",
+  "from": "2025-12-28",
+  "to": "2026-12-28",
   "total": 48,
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1862,6 +1827,16 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-28",
       "count": 0,
       "level": 0
     }
